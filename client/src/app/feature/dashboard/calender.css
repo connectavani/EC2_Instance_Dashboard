@@ -1,0 +1,21 @@
+/* CalendarStyles.css */
+
+/* Medium-sized, indigo-themed buttons */
+.fc .fc-button {
+  font-size: 0.875rem;         /* text-sm */
+  padding: 0.5rem 1rem;        /* px-4 py-2 */
+  border-radius: 0.375rem;     /* rounded-md */
+  background-color: #6366f1;   /* indigo-500 */
+  color: white;
+  border: none;
+  transition: background-color 0.2s ease;
+}
+
+.fc .fc-button:hover:not(:disabled) {
+  background-color: #4f46e5;   /* indigo-600 */
+}
+
+.fc .fc-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
